@@ -4,6 +4,15 @@
 
 基于 **Rust + `eframe/egui` + `rayon`** 构建的桌面端极速选股器，专为高频刷股、多公式连跑与盘中快节奏盯盘打造——依托全市场内存驻留缓存、多核并行计算与公式执行计划短路，实现**秒级选股、快如闪电**的响应体验。
 
+<img width="2559" height="1380" alt="image" src="https://github.com/user-attachments/assets/a75535a6-3cb4-4948-bbd7-5982105b52d5" />
+<img width="2559" height="1380" alt="image" src="https://github.com/user-attachments/assets/35e1839d-99d0-41fc-880b-950682fae04c" />
+<img width="2559" height="1380" alt="image" src="https://github.com/user-attachments/assets/dc8c9791-7595-430f-98a4-2f0fba822d22" />
+<img width="2559" height="1380" alt="image" src="https://github.com/user-attachments/assets/f7a64b43-81da-4f7d-a70e-dd30ab51be67" />
+<img width="2559" height="1380" alt="image" src="https://github.com/user-attachments/assets/f8354415-3e98-4639-8cd8-b5a653665892" />
+<img width="2559" height="1380" alt="image" src="https://github.com/user-attachments/assets/122f1e39-058f-42a5-932c-c85151ea0523" />
+<img width="2559" height="1380" alt="image" src="https://github.com/user-attachments/assets/fe8deffc-cfbd-4f0b-bb6c-74c545daa86e" />
+<img width="2559" height="1380" alt="image" src="https://github.com/user-attachments/assets/0dcc9a4c-f9c5-4623-af3d-e43b61b65f3e" />
+
 ---
 
 ## ⚡ 为什么能做到秒级选股
