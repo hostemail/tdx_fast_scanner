@@ -1,0 +1,15 @@
+{
+  "board": "all30",
+  "lookback_days": 10,
+  "limit_n": 2,
+  "window": 3,
+  "track_window": 5,
+  "cap_max": 100.0,
+  "cap_watch": 150.0,
+  "turn_best": 10.0,
+  "turn_hard": 25.0,
+  "amp_hard": 15.0,
+  "vol_shrink": 1.0,
+  "vol_blow": 2.0,
+  "tdx_vipdoc_path": "D:\\zd_huatai_qyb\\vipdoc"
+}
