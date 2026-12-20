@@ -2,7 +2,7 @@
 
 ⚡ 毫秒级单公式选股 · 秒级全量回归
 
-基于 **Rust + `eframe/egui` + `rayon`** 构建的桌面端极速选股器，专为高频刷股、多公式连跑与盘中快节奏盯盘打造——依托全市场内存驻留缓存、多核并行计算与公式执行计划短路，实现**选股快如闪电**的响应体验。
+基于 **Rust + `eframe/egui` + `rayon`** 构建的桌面端极速选股器，专为高频选股、多公式连跑与盘中快节奏盯盘打造——依托全市场内存驻留缓存、多核并行计算与公式执行计划短路，实现**选股快如闪电**的响应体验。
 
 <img width="2559" height="1380" alt="image" src="https://github.com/user-attachments/assets/a75535a6-3cb4-4948-bbd7-5982105b52d5" />
 <img width="2559" height="1380" alt="image" src="https://github.com/user-attachments/assets/35e1839d-99d0-41fc-880b-950682fae04c" />
